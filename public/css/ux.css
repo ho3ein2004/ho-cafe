@@ -1,0 +1,16 @@
+/* خوانایی و استفاده راحت‌تر */
+.field input,
+.field select,
+.field textarea {
+  min-height: 46px;
+  font-size: 16px; /* جلوگیری از زوم خودکار در آیفون */
+}
+
+@media (pointer: coarse) {
+  .icon-button,
+  .icon-link,
+  .add-button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+}

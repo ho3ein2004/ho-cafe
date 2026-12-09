@@ -1,0 +1,21 @@
+{
+  "name": "ho-cafe",
+  "version": "1.0.0",
+  "description": "وب‌سایت کافه H&O با بک‌اند محلی (Express + SQLite)",
+  "main": "backend/server.js",
+  "private": true,
+  "scripts": {
+    "start": "node backend/server.js",
+    "test": "node --test backend/tests/api.test.js",
+    "set-admin-password": "node backend/scripts/set-admin-password.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "optionalDependencies": {
+    "better-sqlite3": ">=11.7.0"
+  }
+}

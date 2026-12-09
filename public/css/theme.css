@@ -1,0 +1,142 @@
+/* رنگ‌ها همان رنگ‌های اصلی سایت هستند */
+.section {
+  padding-block: clamp(72px, 8vw, 120px);
+}
+.section-head h2,
+.section-title {
+  font-size: clamp(32px, 4.4vw, 56px);
+}
+.button {
+  border-radius: 99px;
+  padding-inline: 28px;
+}
+.hero h1 {
+  font-size: clamp(32px, 4.4vw, 62px);
+  max-width: 640px;
+}
+.marquee {
+  overflow: hidden;
+  background: var(--coffee);
+  border-block: 1px solid rgba(229, 201, 139, 0.25);
+  direction: ltr;
+}
+.marquee div {
+  display: flex;
+  width: max-content;
+  animation: slide 40s linear infinite;
+}
+.marquee:hover div,
+.marquee:focus-within div {
+  animation-play-state: paused;
+}
+.marquee a {
+  direction: rtl;
+  padding: 14px 34px;
+  font: 23px var(--display);
+  color: var(--gold-light);
+  white-space: nowrap;
+}
+@keyframes slide {
+  to {
+    transform: translateX(-50%);
+  }
+}
+.category-card > .category-image,
+.product-media {
+  aspect-ratio: 4/3;
+  border-radius: 14px;
+}
+.category-copy h3 {
+  font-size: 24px;
+}
+.product-card {
+  border-radius: 20px;
+  padding: 8px;
+}
+.product-card::after {
+  border-radius: 20px;
+}
+.product-info {
+  padding-inline: 10px;
+}
+.add-button {
+  border-radius: 50%;
+  width: 42px;
+  height: 42px;
+}
+.intro-image,
+.split-feature-media,
+.cart-row,
+.cart-summary,
+.contact-form,
+.contact-info,
+.profile-aside,
+.profile-main,
+.modal-box,
+.stat-box,
+.admin-panel {
+  border-radius: 18px;
+}
+.split-feature-media {
+  border-radius: 0;
+}
+.detail-image {
+  border-radius: 18px;
+}
+.detail-image img {
+  aspect-ratio: auto;
+  height: auto;
+}
+.field input,
+.field select,
+.field textarea {
+  border-radius: 10px;
+}
+.gallery-grid {
+  grid-template-rows: none;
+  grid-auto-rows: 260px;
+  gap: 16px;
+}
+.gallery-item {
+  display: block;
+  padding: 0;
+  border: 0;
+  border-radius: 16px;
+}
+button.gallery-item {
+  cursor: zoom-in;
+}
+.gallery-grid[style] {
+  grid-auto-rows: 280px;
+}
+.gallery-grid[style] .gallery-item:first-child {
+  grid-row: auto;
+}
+.modal-box:has(.zoomed) {
+  width: min(920px, 100%);
+  padding: 12px;
+}
+.zoomed {
+  width: 100%;
+  max-height: 78vh;
+  object-fit: contain;
+}
+.modal-box:has(.zoomed) .modal-close {
+  background: var(--paper);
+  border-radius: 50%;
+}
+@media (max-width: 780px) {
+  .gallery-grid,
+  .gallery-grid[style] {
+    grid-auto-rows: 170px;
+    gap: 9px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquee div {
+    animation: none;
+  }
+  .marquee {
+    overflow-x: auto;
+  }
+}
