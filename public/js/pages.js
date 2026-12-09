@@ -40,26 +40,26 @@ function homePage() {
     "arrow",
   )}</a></div><div class="intro-image reveal"><img src="${"images/latte-art.jpg"}" alt="دم‌آوری آرام قهوه تخصصی" loading="lazy"></div></div></section>
   <section class="section" style="background:#f7f2e9"><div class="container">${sectionHead(
-    "انتخاب‌های محبوب",
-    "لحظه‌تان را با چه طعمی آغاز می‌کنید؟",
-    "از قهوه‌های دقیق و دمی تا شیرینی‌های دست‌ساز؛ انتخابی برای هر سلیقه.",
+    "پیشنهاد ویژه",
+    "طعم‌هایی برای ساختن لحظه‌های به‌یادماندنی",
+    "از عطر دل‌انگیز قهوه تا طعم بی‌نظیر شیرینی‌های تازه؛ اینجا هر انتخاب، شروع یک تجربه لذت‌بخش است.",
     { href: "#/menu", label: "تمام دسته‌ها" },
   )}<div class="category-grid">${shownCategories
     .map((item, index) => categoryCard(item, index))
     .join("")}</div></div></section>
   <section class="section"><div class="container">${sectionHead(
-    "پرفروش‌های خانه",
-    "فنجان‌هایی که دوباره انتخاب می‌شوند",
-    "انتخاب‌های محبوب مهمانان H&O، با دانه تازه و آماده‌سازی روز.",
+    "محبوب‌ترین انتخاب‌ها",
+    "طعم‌هایی که همیشه طرفدار دارند",
+    "از نوشیدنی‌های خاص و خوش‌عطر تا انتخاب‌های منحصربه‌فرد؛ محبوب‌ترین طعم‌ها برای لحظاتی که ارزش تکرار دارند.",
     { href: "#/menu", label: "دیدن منوی کامل" },
   )}${productGrid(best)}</div></section>
-  <section class="offer-band"><div class="offer-content"><span class="eyebrow">پیشنهاد ویژه کافه</span><h2>یک قهوه خوب، شروع آرام یک روز تازه است.</h2><p>با کد نمایشی HO10، در سبد خرید ۱۰٪ تخفیف آزمایشی تجربه کنید.</p><a class="button button-gold" href="#/menu">انتخاب قهوه ${icon(
+  <section class="offer-band"><div class="offer-content"><span class="eyebrow">پیشنهاد ویژه امروز</span><h2>لحظه‌ای برای خودتان، با طعمی فراموش‌نشدنی</h2><p>با استفاده از کد تخفیف COFFEE10، از ۱۰٪ تخفیف در سفارش خود لذت ببرید.</p><a class="button button-gold" href="#/menu">انتخاب قهوه ${icon(
     "arrow",
   )}</a></div></section>
   <section class="section" style="background:#f7f2e9"><div class="container">${sectionHead(
     "تازه‌های منو",
-    "چیزهای تازه برای کشف‌کردن",
-    "دانه‌ها و ترکیب‌هایی که به‌تازگی به منوی H&O اضافه شده‌اند.",
+    "طعم‌های جدید، تجربه‌های تازه",
+    "با انتخاب‌های تازه و ترکیب‌های متفاوت آشنا شوید؛ شاید طعم بعدیِ موردعلاقه‌تان همین‌جا منتظر شما باشد.",
     { href: "#/menu", label: "مشاهده محصولات تازه" },
   )}${productGrid(recent)}</div></section>
   ${
@@ -72,7 +72,7 @@ function homePage() {
         )}${productGrid(viewed)}</div></section>`
       : ""
   }
-  <section class="split-feature"><div class="split-feature-media"><img src="${"images/pour-over.jpg"}" alt="عصاره‌گیری دستی قهوه تک‌خاستگاه" loading="lazy"></div><div class="split-feature-copy"><span class="eyebrow">قهوه تخصصی</span><h2>هر خاستگاه، امضای خودش را دارد.</h2><p>دانه‌های تک‌خاستگاه H&amp;O با توجه به فصل و کیفیت انتخاب می‌شوند. دم‌آوری دستی کمک می‌کند شیرینی، اسیدیته و رایحه طبیعی هر دانه را در فنجان پیدا کنید.</p><a class="text-button" href="#/category/specialty-coffee">کشف قهوه‌های تخصصی ${icon(
+  <section class="split-feature"><div class="split-feature-media"><img src="${"images/pour-over.jpg"}" alt="عصاره‌گیری دستی قهوه تک‌خاستگاه" loading="lazy"></div><div class="split-feature-copy"><span class="eyebrow">قهوه تخصصی</span><h2>عطر و طعمی که از دل دانه‌ها آغاز می‌شود</h2><p>هر دانه داستان و شخصیت منحصربه‌فرد خودش را دارد. با انتخاب بهترین دانه‌ها و دم‌آوری اصولی، تجربه‌ای متفاوت از طعم واقعی قهوه را کشف کنید.</p><a class="text-button" href="#/category/specialty-coffee">کشف قهوه‌های تخصصی ${icon(
     "arrow",
   )}</a></div></section>
   <section class="section"><div class="container">${sectionHead(
