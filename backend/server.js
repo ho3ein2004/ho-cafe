@@ -7,12 +7,12 @@ async function main() {
   const server = app.listen(config.PORT, config.HOST, () => {
     const shown = config.HOST === "0.0.0.0" ? "localhost" : config.HOST;
     console.log("");
-    console.log("  ✔ سرور H&O آماده است");
-    console.log(`  ▸ سایت:         http://${shown}:${config.PORT}`);
-    console.log(`  ▸ پنل مدیریت:   http://${shown}:${config.PORT}/#/admin`);
-    console.log(`  ▸ دیتابیس:      ${config.DB_FILE}  (${db.driver})`);
-    console.log(`  ▸ تصاویر:       ${config.UPLOADS_DIR}`);
-    console.log("  برای توقف سرور: Ctrl + C");
+    console.log("  ✔ H&O Server is ready");
+    console.log(`  ▸ Website:       http://${shown}:${config.PORT}`);
+    console.log(`  ▸ Admin Panel:   http://${shown}:${config.PORT}/#/admin`);
+    console.log(`  ▸ Database:      ${config.DB_FILE}  (${db.driver})`);
+    console.log(`  ▸ Uploads:       ${config.UPLOADS_DIR}`);
+    console.log("  To stop the server: Ctrl + C");
     console.log("");
   });
 

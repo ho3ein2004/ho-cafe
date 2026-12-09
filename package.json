@@ -1,3 +1,4 @@
+
 {
   "name": "ho-cafe",
   "version": "1.0.0",
@@ -6,6 +7,7 @@
   "private": true,
   "scripts": {
     "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js",
     "test": "node --test backend/tests/api.test.js",
     "set-admin-password": "node backend/scripts/set-admin-password.js"
   },
@@ -14,6 +16,9 @@
   },
   "dependencies": {
     "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
   },
   "optionalDependencies": {
     "better-sqlite3": ">=11.7.0"
